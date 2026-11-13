@@ -33,15 +33,18 @@ The installer is not signed, so Windows SmartScreen warns about it: click **More
 
 ## Starting a game
 
-- **Host:** on the home page, type your name and pick a colour. Set the hide time, the seek time and the number of
+- **Host:** on the home page, type your name and pick a colour. Dress up in **MY LOOK**: a hat,
+  something on your face and something on your back, in any colour. Set the hide time, the seek time and the number of
   rounds. Then press **Play in the Neon City!**. Your address is shown under the Play button.
-- **Friends:** choose **Join a friend** and type the host's address.
+- **Friends:** choose **Join a friend** and type the host's address. Pick your team: the **Host's team** (you seek
+  when the host seeks and hide when they hide), the **Other team** (the opposite), or **Either** (take turns).
 - **Players panel** (top right):
   - **Bots:** Off, Easy, Medium or Hard. Easy bots are slow and never run, so a 6-year-old can beat them. Hard bots
     hear running feet, run away and free their friends. Friends who join take a bot's place.
   - **Players hiding:** how many hide.
   - **Seekers:** Auto, or 1 to 3. Auto gives one seeker for up to 5 hiders, two for 6-10 and three for more.
-  - **You:** I seek, I hide, or Turns (everyone takes turns).
+  - **You:** I seek, I hide, or Turns (everyone takes turns). Friends on a team keep to it; a friend on Either means
+    everyone takes turns.
 - **Time:** Night (the default) or Day. At night it's dark and only the seeker has a flashlight.
 - **Sparkles:** On or Off. Sparkles are the power-ups (see below).
 - When everyone is in, the host presses **Enter** (or *Start* in the Esc menu).
@@ -53,15 +56,15 @@ The installer is not signed, so Windows SmartScreen warns about it: click **More
 2. Then the seekers look. A seeker walks right up to a hider and **clicks** to find them.
 3. Found players go to the Seeker's Den, **chained to the spot** with a ball and chain, so they can't move.
    **Laser bars** across its door keep them in too. They can watch the others play (click to switch players).
-4. **Freeing your friends** takes two things, in either order:
-   - **Unchain them:** a hider goes into the Den (the lasers don't stop hiders), looks at a chained friend and
-     **holds click for 2.5 seconds**. Do it for each friend.
+4. **Freeing your friends** takes two steps:
    - **Turn off the lasers:** press the **big green button** beside the door (walk up to it and click). The lasers
-     switch off for **12 seconds**, and an alarm goes off that everyone hears.
+     keep hiders out too, so this comes first. They switch off for **12 seconds**, and an alarm goes off that
+     everyone hears.
+   - **Unchain them:** run into the Den, look at a chained friend and **click**. Do it for each friend.
 
    Every unchained friend who runs out of the door while the lasers are off is free and can hide again. When the
-   lasers flicker they're about to come back on, and anyone still inside stays in. The button needs a few seconds'
-   rest before it works again.
+   lasers flicker they're about to come back on, and anyone still inside stays in (a hider inside can still walk
+   out). The button needs a few seconds' rest before it works again.
 5. The alarm is fair to the seekers too. They know to hurry back, they get 10 more seconds for each friend who
    escapes, and freed friends can be found again. Friends who were just freed can't be tagged for a moment, so a
    seeker standing at the door can't catch them straight back.
@@ -100,7 +103,7 @@ it. Everyone is told when a Sparkle is used.
 | Jump (you can climb through any window) | Space | A |
 | Crouch (squeeze under beds and tables) | C or Ctrl | B |
 | Run | Shift | Click left stick |
-| Find a hider (seeker). Press the Den's button, or hold on a chained friend to unchain them (hider). Watch the next player (found) | Left click or E | Right trigger or X |
+| Find a hider (seeker). Press the Den's button, or click on a chained friend to unchain them (hider). Watch the next player (found) | Left click or E | Right trigger or X |
 | Use your Sparkle | Q | Right shoulder |
 | Flashlight (seeker, at night) | F | D-pad down |
 | Big map, one panel per floor (the small map is always in the corner) | M | D-pad up |
