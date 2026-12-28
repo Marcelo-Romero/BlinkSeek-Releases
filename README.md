@@ -38,6 +38,7 @@ The installer is not signed, so Windows SmartScreen warns about it: click **More
   rounds. Then press **Play in the Neon City!**. Your address is shown under the Play button.
 - **Friends:** choose **Join a friend** and type the host's address. Pick your team: the **Host's team** (you seek
   when the host seeks and hide when they hide), the **Other team** (the opposite), or **Either** (take turns).
+  Joining in the middle of a round is fine: you hide straight away, and your team counts from the next round.
 - **Players panel** (top right):
   - **Bots:** Off, Easy, Medium or Hard. Easy bots are slow and never run, so a 6-year-old can beat them. Hard bots
     hear running feet, run away and free their friends. Friends who join take a bot's place.
